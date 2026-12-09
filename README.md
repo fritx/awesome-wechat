@@ -49,6 +49,7 @@
 ## Rust
 
 - [Zlatanwic/weixin-mcp-rs](https://github.com/Zlatanwic/Wechat-Read-MCP-in-Rust): <sup>(公众号)</sup> <sup>(Framework)</sup> 一个基于Rust语言的MCP服务器，可通过Chrome浏览器读取微信公众号文章
+- [liusheng22/wxkit](https://github.com/liusheng22/wxkit): <sup>(个人号)</sup> <sup>(CLI)</sup> 微信4.x本地数据库离线查询与审计：聊天记录、消息、附件、公众号文章，严格只读，支持 macOS/Windows/Linux。（Rust）
 
 
 ## Elixir
