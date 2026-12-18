@@ -20,6 +20,7 @@
 - [fritx/share.wx](https://github.com/fritx/share.wx): <sup>(公众号)</sup> <sup>(App)</sup> 微信jssdk 分享生成器
 - [fritx/mp.wx](https://github.com/fritx/mp.wx): <sup>(公众号)</sup> <sup>(Framework)</sup> 微信公众号项目后端架构
 - [sweesama/readgzh](https://github.com/sweesama/readgzh): <sup>(公众号)</sup> <sup>(WebUI/API/MCP)</sup> 将已有公开公众号文章链接转换为适合 AI 阅读的正文或 Markdown，提供网页、REST API 和远程 MCP 服务。
+- [alapha888/md-publisher](https://github.com/alapha888/md-publisher): <sup>(公众号)</sup> <sup>(WebUI/浏览器扩展)</sup> Markdown 多平台排版助手：一次编写，一键适配微信公众号 / 知乎 / 稀土掘金，本地处理不上传；基于 doocs/md 二次开发，另有 Edge 扩展版。
 
 
 ## Python
