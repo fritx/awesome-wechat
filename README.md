@@ -59,6 +59,10 @@
 - [goofansu/wechat-elixir](https://github.com/goofansu/wechat-elixir): <sup>(公众号)</sup> <sup>(CLI)</sup> Wechat sdk for Elixir
 
 
+## Agent Skills
+
+- [oaze-aigc/wechat-official-account-ops-skill](https://github.com/oaze-aigc/wechat-official-account-ops-skill): <sup>(公众号)</sup> <sup>(Agent Skill)</sup> 微信公众号全链路托管 skill（运行在 Muse 环境）：扫码接管、热点选题、原创写稿、授权真图配图、报纸感排版、定时群发，发表前管理员扫码确认不可绕过。触发词「帮我托管微信公众号」。MIT License
+
 ## Docs
 
 - [RelatedProject - Chatie/wechaty Wiki](https://github.com/chatie/wechaty/wiki/RelatedProject)
