@@ -34,6 +34,7 @@
 - [whtsky/WeRoBot](https://github.com/whtsky/WeRoBot): <sup>(公众号)</sup> <sup>(SDK)</sup> WeRoBot是一个微信机器人框架
 - [jeffkit/wechat](https://github.com/jeffkit/wechat): <sup>(公众号)</sup> <sup>(SDK)</sup> A wechat python SDK
 - [wq19901103wq/wechat-mac-rpa](https://github.com/wq19901103wq/wechat-mac-rpa): <sup>(个人号)</sup> <sup>(GUI)</sup> 基于多模态视觉感知与LLM Agent的macOS微信自动化框架。不碰微信协议、不读数据库，用AI视觉"看"微信界面自动回复消息。支持记忆系统、数字分身、多Agent架构、智能家居/3D打印Skill。Python / AppleScript / 多模态LLM / 向量数据库。MIT License。
+- [FeedMCP/wechat-article-export](https://github.com/FeedMCP/wechat-article-export): <sup>(公众号)</sup> <sup>(CLI)</sup> 按公众号名称批量导出历史文章为 Markdown、Excel 和 CSV，可附带阅读数、点赞数和精选留言，支持中断后续传。只用 Python 标准库，取数需 FeedMCP API Key（按次计费）。MIT License
 
 
 ## PHP
