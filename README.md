@@ -20,6 +20,7 @@
 - [fritx/share.wx](https://github.com/fritx/share.wx): <sup>(公众号)</sup> <sup>(App)</sup> 微信jssdk 分享生成器
 - [fritx/mp.wx](https://github.com/fritx/mp.wx): <sup>(公众号)</sup> <sup>(Framework)</sup> 微信公众号项目后端架构
 - [sweesama/readgzh](https://github.com/sweesama/readgzh): <sup>(公众号)</sup> <sup>(WebUI/API/MCP)</sup> 将已有公开公众号文章链接转换为适合 AI 阅读的正文或 Markdown，提供网页、REST API 和远程 MCP 服务。
+- [joinwell52-AI/weixin-bridge](https://github.com/joinwell52-AI/weixin-bridge): <sup>(个人号)</sup> <sup>(MCP)</sup> 微信桥，通过个人微信继续电脑上的 Codex 对话，切换会话、查询进度和收发文件。
 
 
 ## Python
