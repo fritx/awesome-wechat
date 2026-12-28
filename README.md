@@ -52,6 +52,7 @@
 
 - [Zlatanwic/weixin-mcp-rs](https://github.com/Zlatanwic/Wechat-Read-MCP-in-Rust): <sup>(公众号)</sup> <sup>(Framework)</sup> 一个基于Rust语言的MCP服务器，可通过Chrome浏览器读取微信公众号文章
 - [liusheng22/wxkit](https://github.com/liusheng22/wxkit): <sup>(个人号)</sup> <sup>(CLI)</sup> 微信4.x本地数据库离线查询与审计：聊天记录、消息、附件、公众号文章，严格只读，支持 macOS/Windows/Linux。（Rust）
+- [shiyue1250/nuttle](https://github.com/shiyue1250/nuttle): <sup>(个人号)</sup> <sup>(公众号)</sup> <sup>(GUI/MCP)</sup> 囤囤鼠，本地桌面应用：把看过的公众号文章、视频号和微信聊天（读取本机数据库，需手动开启）存进本机资料库，供 Claude Code、Codex 等通过 MCP 检索和引用，支持 macOS/Windows。（Rust）
 
 
 ## Elixir
