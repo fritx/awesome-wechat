@@ -67,3 +67,4 @@
 - [挖掘微信Web版通信的全过程](http://www.tanhao.me/talk/1466.html/)
 - [微信协议简单调研笔记](http://www.blogjava.net/yongboy/archive/2015/11/05/410636.html)
 - [微信 iLink bot 协议实战笔记（2026-11 生产实测，附英文版）](https://github.com/geekkkk404/trendradar2wechat/blob/main/docs/ilink-protocol-notes.md)：QR 授权状态机 / sendmessage·getupdates 报文结构 / context_token 回传机制与 ~30 分钟 TTL / ret=0 无 message_id 的静默吞包指纹与风控教训
+- [chatapi-site/wechat-mcp](https://github.com/chatapi-site/wechat-mcp): <sup>(个人号)</sup> <sup>(MCP/API)</sup> 面向 AI 助手的个人微信远程 MCP 服务（Streamable HTTP + OAuth 2.1），提供 40 个标准工具支持消息收发、群聊与联系人查询、历史同步及 Webhook 推送；附[方案对比](https://chatapi.site/blog/wechat-mcp-comparison)与[接入指南](https://chatapi.site/blog/ai-assistant-wechat-guide)。
