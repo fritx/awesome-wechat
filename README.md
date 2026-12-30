@@ -20,6 +20,7 @@
 - [fritx/share.wx](https://github.com/fritx/share.wx): <sup>(公众号)</sup> <sup>(App)</sup> 微信jssdk 分享生成器
 - [fritx/mp.wx](https://github.com/fritx/mp.wx): <sup>(公众号)</sup> <sup>(Framework)</sup> 微信公众号项目后端架构
 - [sweesama/readgzh](https://github.com/sweesama/readgzh): <sup>(公众号)</sup> <sup>(WebUI/API/MCP)</sup> 将已有公开公众号文章链接转换为适合 AI 阅读的正文或 Markdown，提供网页、REST API 和远程 MCP 服务。
+- [co-pine/songguo](https://github.com/co-pine/songguo): <sup>(公众号)</sup> <sup>(CLI/MCP/排版)</sup> 松果看板官方 CLI、本地 MCP Server 与离线公众号 Markdown 排版工具（14 套主题、外链转脚注、多平台规范校验），配套免登录在线[公众号排版器](https://songguo.lzkz.top/tools/wechat-formatter)与[多平台分发工作台](https://songguo.lzkz.top/distribute)。MIT License
 
 
 ## Python
